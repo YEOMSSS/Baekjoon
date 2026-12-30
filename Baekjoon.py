@@ -1,5 +1,5 @@
 # Authored by : marigold2003
-# Date : 2026-12-30
+# Date : 2026-12-31
 # Link : https://www.acmicpc.net/problem/00000000000000000000000000
 
 
