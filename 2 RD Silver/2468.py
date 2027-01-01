@@ -60,7 +60,7 @@ def main() -> None:
 
     result = 0
 
-    for rain in range(1, 101):
+    for rain in range(0, 101):
         count = 0
         visited = [[False] * N for _ in range(N)]
 
